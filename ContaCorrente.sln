@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContaCorrente", "ContaCorrente.csproj", "{6574A055-3036-4C29-A60D-141B941457B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6574A055-3036-4C29-A60D-141B941457B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6574A055-3036-4C29-A60D-141B941457B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6574A055-3036-4C29-A60D-141B941457B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6574A055-3036-4C29-A60D-141B941457B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {44654244-62AA-44A9-9FEB-52E7D2E13064}
+	EndGlobalSection
+EndGlobal
